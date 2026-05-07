@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+
+
+<script>
+/* SCROLL REVEAL */
+const reveals = document.querySelectorAll(".project-card, .special-card, .about-container, .skills-box, .approach-box, .why-card");
+
+window.addEventListener("scroll", () => {
+  reveals.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      el.classList.add("reveal", "active");
+    }
+  });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="logo">
+  <a href="#home">
+    <img src="logo.png" alt="Soft Crack Logo" class="logo-img">
+  </a>
+</div>
+
+  <nav class="nav-links">
+    <a href="#home">home  </a>
+    <a href="#project">project  </a>
+    <a href="#specialization">specialization</a>
+    <a href="#about">about</a>
+  </nav>
+<button class="hamburger" onclick="this.closest('.navbar').querySelector('.nav-links').classList.toggle('open')">
+  <span></span><span></span><span></span>
+</button>
+
+
+  <div class="nav-buttons">
+    
+    <a href="#about">
+  <button class="signup-btn">Get in touch</button>
+</a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+
+  <div class="hero-content">
+    <h6>— SOFTWARE TESTING</h6>
+    <h1>BUILDING THE WEB</h1>
+    <h1>FOR YOUR BUSINESS</h1>
+
+    <div class="info-box">
+      <div class="profile-img">
+        <img src="bt.png" alt="profile">
+      </div>
+      <p>
+        Passionate about creating intuitive and engaging user experiences.
+        Specializing in transforming ideas into beautifully crafted digital products.
+      </p>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+
+  <div class="stat-box">
+    <h3>+5</h3>
+    <p>Years Experience</p>
+  </div>
+
+  <div class="stat-box">
+    <h3>+150</h3>
+    <p>Projects Completed</p>
+  </div>
+
+  <div class="stat-box">
+    <h3>+20</h3>
+    <p>Worldwide Clients</p>
+  </div>
+
+</div>
+
+    <div class="bottom-btn">
+  <a href="#about">
+    <button>Get Started →</button>
+  </a>
+</div>
+
+  </div>
+
+  <div class="hero-image">
+    <img src="cc1.png" alt="hero">
+  </div>
+
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="project" class="projects">
+
+  <div class="projects-header">
+    <div>
+      <h5>Selected Work</h5>
+      <h1>PROJECTS</h1>
+    </div>
+    
+  </div>
+
+  <div class="project-list">
+
+    <!-- Repeat card -->
+    <div class="project-card">
+      <img src="p1.png">
+      <div class="project-info">
+        <span>— 01</span>
+        <h3>Pacman 3D Model Game</h3>
+        <p>Interactive 3D Pacman built with Three.js and WebGL.</p>
+        <div class="tags">Three.js • WebGL • JS</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="p2.png">
+      <div class="project-info">
+        <span>— 02</span>
+        <h3>3D Landing Page</h3>
+        <p>Interactive landing page with GSAP animations.</p>
+        <div class="tags">Three.js • GSAP • HTML/CSS</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="p33.png">
+      <div class="project-info">
+        <span>— 03</span>
+        <h3>Fitness Tracker</h3>
+        <p>Track workouts and progress.</p>
+        <div class="tags">React • Node • MongoDB</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="p4.png">
+      <div class="project-info">
+        <span>— 04</span>
+        <h3>Database CLI</h3>
+        <p>Automated backup system.</p>
+        <div class="tags">Python • CLI • PostgreSQL</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="p5.png">
+      <div class="project-info">
+        <span>— 05</span>
+        <h3>Employee System</h3>
+        <p>HR management system.</p>
+        <div class="tags">Java • JDBC • MySQL</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="p6.png">
+      <div class="project-info">
+        <span>— 06</span>
+        <h3>Billing System</h3>
+        <p>Invoice & payment system.</p>
+        <div class="tags">Next.js • Stripe • PostgreSQL</div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= SPECIALTIES ================= -->
+<section id="specialization" class="specialties">
+
+  <div class="special-header">
+    <h5>What I Do</h5>
+    <h1>SPECIALTIES</h1>
+  </div>
+
+  <div class="special-grid">
+
+    <!-- 1 -->
+    <div class="special-card">
+      <img src="s1.png" alt="AI Agent">
+      <h3>AI Agent Development</h3>
+      <p>Intelligent AI agents and automation pipelines that learn and solve real-world problems.</p>
+    </div>
+
+    <!-- 2 -->
+    <div class="special-card">
+      <img src="s2.png" alt="WordPress">
+      <h3>WordPress Development</h3>
+      <p>Custom themes, plugins and optimized websites with high performance and SEO.</p>
+    </div>
+
+    <!-- 3 -->
+    <div class="special-card">
+      <img src="s3.png" alt="SaaS">
+      <h3>SaaS Product Development</h3>
+      <p>Complete SaaS solutions from MVP to scalable systems with authentication and subscriptions.</p>
+    </div>
+
+    <!-- 4 -->
+    <div class="special-card">
+      <img src="s4.png" alt="API">
+      <h3>API & Integration</h3>
+      <p>Seamless integration of APIs and third-party systems for automation workflows.</p>
+    </div>
+
+    <!-- 5 -->
+    <div class="special-card">
+      <img src="s5.png" alt="UI UX">
+      <h3>UI/UX Design</h3>
+      <p>Modern, user-focused interfaces with pixel-perfect design and smooth experience.</p>
+    </div>
+
+    <!-- 6 -->
+    <div class="special-card">
+      <img src="s6.png" alt="Full Stack">
+      <h3>Full Stack Engineering</h3>
+      <p>End-to-end scalable apps from frontend to backend with modern frameworks.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="about">
+<div class="about-con">
+    <h1>ABOUT</h1>
+</div>
+  <div class="about-container">
+
+    <!-- LEFT IMAGE -->
+
+    
+    <div class="about-image">
+      <img src="cup(1).jpeg" alt="profile">
+      <div class="exp-box">
+        <h3>+5</h3>
+        <p>Years of Experience</p>
+      </div>
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="about-content">
+      <h5>ABOUT ME</h5>
+      <h1>WHO I AM</h1>
+
+      <div class="about-text">
+
+  <p class="intro">
+    I'm a full stack developer with <strong>4+ years of experience</strong> turning ideas into real, 
+    working products on the web.
+  </p>
+
+  <p>
+    I've built AI-powered agents, enterprise billing platforms, and 3D interactive experiences — 
+    and I care just as much about how something feels as how it works.
+  </p>
+
+  <h2>What I believe</h2>
+
+  <p>
+    Great software is equal parts engineering and artistry. A clean codebase and a beautiful interface 
+    aren't competing priorities — they're both part of the same job.
+     I hold both to a high standard.
+  </p>
+
+  
+
+</div>
+
+      <!-- Social Buttons -->
+      <div class="about-social">
+        
+        <a href="mailto:naushadshaikh94626@gmail.com">Gmail</a>
+        <a href="#">GitHub</a>
+        <a href="https://www.linkedin.com/in/naushad-shaikh-262709374" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- STATS -->
+  <div class="about-stats">
+
+  <div class="stat-box">
+    <h3>+5</h3>
+    <p>Years Experience</p>
+  </div>
+
+  <div class="stat-box">
+    <h3>+150</h3>
+    <p>Projects Completed</p>
+  </div>
+
+  <div class="stat-box">
+    <h3>+150</h3>
+    <p>Happy Clients</p>
+  </div>
+
+  <div class="stat-box">
+    <h3>99%</h3>
+    <p>Satisfaction</p>
+  </div>
+
+</div>
+</section>
+
+
+<!-- ================= SKILLS & APPROACH ================= -->
+<section class="skills-section">
+
+  <div class="skills-header">
+    <h2>Skills</h2>
+    <p>Crafting seamless UI/UX and clean code</p>
+  </div>
+
+  <div class="skills-grid">
+
+    <!-- Card 1 -->
+    <div class="skill-card">
+      <h3>Core Skills</h3>
+      <div class="tags">
+        <span>UI/UX layout</span>
+        <span>Frontend Dev</span>
+        <span>Responsive Web Design</span>
+        <span>Component-Based Design</span>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="skill-card">
+      <h3>Frontend Tech</h3>
+      <div class="tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JS</span>
+        <span>WordPress</span>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="skill-card">
+      <h3>Design Tools</h3>
+      <div class="tags">
+        <span>Figma</span>
+        <span>Photoshop</span>
+        <span>Illustrator</span>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="skill-card">
+      <h3>Tools & Interaction</h3>
+      <div class="tags">
+        <span>GitHub</span>
+        <span>Netlify</span>
+        <span>GSAP</span>
+        <span>UI interactions</span>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="why">
+
+  <div class="why-header">
+    <h5>Why Choose Us</h5>
+    <h2>WHY CHOOSE US?</h2>
+    <p>We deliver high-quality solutions that drive real results.</p>
+  </div>
+
+  <div class="why-grid">
+
+    <div class="why-card">
+      <div class="icon"></div>
+      <h3>Quality Assurance</h3>
+      <p>We follow best practices to ensure top-notch quality in every project.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon"></div>
+      <h3>On-Time Delivery</h3>
+      <p>We respect deadlines and deliver projects on time.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon"></div>
+      <h3>Client-Centric</h3>
+      <p>Your satisfaction is our priority. We work closely with you.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon"></div>
+      <h3>Secure & Reliable</h3>
+      <p>We build secure and scalable systems you can trust.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon"></div>
+      <h3>Innovative Solutions</h3>
+      <p>We use modern tech to give you a competitive edge.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="icon"></div>
+      <h3>24/7 Support</h3>
+      <p>We are always available whenever you need help.</p>
+    </div>
+
+  </div>
+
+  <!-- Stats -->
+  <div class="why-stats">
+
+    <div class="stat">
+      <h3>150+</h3>
+      <p>Happy Clients</p>
+    </div>
+
+    <div class="stat">
+      <h3>+150</h3>
+      <p>Projects</p>
+    </div>
+
+    <div class="stat">
+      <h3>+5</h3>
+      <p>Years Experience</p>
+    </div>
+
+    <div class="stat">
+      <h3>99%</h3>
+      <p>Satisfaction</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-col">
+      <h2>Soft Crack</h2>
+      <p>We solve real-world web problems with modern digital solutions.</p>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+        <li>AI Automation</li>
+        <li>UI/UX Design</li>
+        <li>Web Development</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>Email:</p>
+      <a href="mailto:naushadshaikh94626@gmail.com">
+        naushadshaikh94626@gmail.com
+      </a>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-col">
+      <h3>Connect</h3>
+      <a href="https://www.linkedin.com/in/naushad-shaikh-262709374" target="_blank">
+        LinkedIn
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Soft Crack. All rights reserved.</p>
+  </div>
+
+</footer>
+
+
+
+
+
+
+</body>
+</html>
